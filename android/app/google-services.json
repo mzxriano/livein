@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "427625037294",
+    "project_id": "livein-8ae62",
+    "storage_bucket": "livein-8ae62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427625037294:android:3527305863fa4f816822ff",
+        "android_client_info": {
+          "package_name": "com.example.livein"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "427625037294-io3h7srlt3tas18tr79gi6p8mb111t6i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.livein",
+            "certificate_hash": "656d1a95de75910a630883f548d46191f431123f"
+          }
+        },
+        {
+          "client_id": "427625037294-tit04vtnal6hspunj82714eg1nu26rlg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmvZQbVGcRe11MjpBvLYXDTBo63e7I74E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "427625037294-tit04vtnal6hspunj82714eg1nu26rlg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "427625037294-v3jkf6hahdgum27v7sue6obs4f3o0s5h.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.livein"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,70 @@
+name: livein
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.3.0
+  firebase_auth: ^5.1.4
+  cloud_firestore: ^5.4.0
+  firebase_storage: ^12.3.0
+  firebase_app_check: ^0.3.0
+
+  # Google Sign In
+  google_sign_in: ^6.2.1
+
+  # Facebook Sign In
+  flutter_facebook_auth: ^6.1.2
+
+  # HTTP for OpenStreetMap API
+  http: ^1.2.1
+
+  # Image Picker for profile photos
+  image_picker: ^1.0.7
+
+  # Live Map (OpenStreetMap - FREE, no API key)
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # Local storage (mocked app state)
+  shared_preferences: ^2.2.3
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.11.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/gcash.png
+    - assets/images/paymaya.png
+    - assets/images/bdo.png
+    - assets/images/bpi.png
+    - assets/images/LIVEIN_LOGO.png
+    - assets/images/google_icon.png
+    - assets/images/facebook_icon.png
+    - assets/images/choose_1.png
+    - assets/images/choose_2.png
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: assets/images/LIVEIN_LOGO.png
+
+  android_adaptive_icon:
+    foreground_image: assets/images/LIVEIN_LOGO.png
+    background_color: "#FFFFFF"
